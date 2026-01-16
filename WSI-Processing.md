@@ -6,3 +6,5 @@ Pending formatting
     - TCGA-KIRP
     - TCGA-CESC
     - TCGA-COAD
+
+- reference exact preprocessing protocol from RNA-CDM: donwsampled to 20x magnification, non-overlapping tiles of 256 x 256 pixels
